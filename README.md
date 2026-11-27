@@ -4,7 +4,7 @@ Los datos del `sp500_stocks.csv` contienen la siguiente información: `Date,Symb
 
 Haz lo siguiente: 
 
-1. Clona el proyecto
+1. Clona el proyecto. Unzip datos.zip
 
 2. Ejecuta el fichero `main.py` e introduce tu nombre
     - Obtendrás el ticker/símbolo de la compañía a analizar
